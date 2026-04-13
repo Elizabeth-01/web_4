@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бібліотека</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Онлайн-бібліотека</h1>
+</header>
+
+<nav aria-label="Головне меню">
+    <ul>
+        <li><a href="#section1" aria-current="page">Каталог</a></li>
+        <li><a href="#section2">Жанри</a></li>
+        <li><a href="#section3">Автори</a></li>
+        <li><a href="#section4">Контакти</a></li>
+
+    </ul>
+</nav>
+
+<main>
+    <!-- Каталог -->
+    <section id="section1">
+        <h2 class="catalog-title">Каталог книг</h2>
+
+        <h3>Опис</h3>
+        <p>
+            Наша онлайн-бібліотека — це простір для тих, хто цінує українську літературу.
+        </p>
+
+        <!-- Інтерактивний компонент пошуку -->
+        <div class="search-box">
+            <label for="searchInput">Пошук за назвою або автором:</label><br>
+            <input type="text" id="searchInput" placeholder="Введіть автора або назву книги">
+            <button id="searchButton" class="btn">Пошук</button>
+            <button id="resetButton" class="btn">Скинути</button>
+            <p id="errorMessage" class="error"></p>
+        </div>
+
+        <!-- Таблиця -->
+        <table>
+            <caption>Каталог книг</caption>
+            <thead>
+            <tr>
+                <th scope="col">Автор</th>
+                <th scope="col">Назва</th>
+                <th scope="col">Рік</th>
+                <th scope="col">Жанр</th>
+            </tr>
+            </thead>
+            <tbody id="catalogBody"></tbody>
+            <tfoot>
+            <tr>
+                <td colspan="4" id="totalBooks">Всього книг: 0</td>
+            </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- Жанри -->
+    <section id="section2">
+        <h2>Жанри</h2>
+        <ul>
+            <li>Поезія</li>
+            <li>Драма</li>
+            <li>Роман</li>
+            <li>Повість</li>
+        </ul>
+    </section>
+
+    <!-- Автори -->
+    <section id="section3">
+        <h2>Автори</h2>
+        <ul>
+            <li>Тарас Шевченко</li>
+            <li>Леся Українка</li>
+            <li>Іван Франко</li>
+            <li>Ліна Костенко</li>
+        </ul>
+        <figure>
+            <img src="Автори.png" alt="Портрети авторів" class="portrait">
+        </figure>
+    </section>
+</main>
+
+<!-- Контакти -->
+<section id="section4">
+    <h2>Контакти</h2>
+    <ul>
+        <li><strong>Адреса:</strong> м. Київ, вул. Літературна, 10</li>
+        <li><strong>Телефон:</strong> +380 (44) 123-45-67</li>
+        <li><strong>Email:</strong> info@library.ua</li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2026 Онлайн-бібліотека</p>
+</footer>
+
+<!-- Підключення JavaScript -->
+<script src="script.js" defer></script>
+
+</body>
+</html>
